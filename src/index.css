@@ -1,0 +1,12 @@
+@keyframes fly {
+  0%   { transform: translate(-50px, -50px) rotate(0deg); }
+  25%  { transform: translate(80px, -30px) rotate(45deg); }
+  50%  { transform: translate(100px, 50px) rotate(90deg); }
+  75%  { transform: translate(-40px, 70px) rotate(135deg); }
+  100% { transform: translate(-50px, -50px) rotate(360deg); }
+}
+
+.animate-fly {
+  animation: fly 6s linear infinite;
+}
+@import "tailwindcss";
